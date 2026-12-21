@@ -1,4 +1,4 @@
-From 293c3f9b79ef50121372596ef095ec287e3d53e6 Mon Sep 17 00:00:00 2001
+From 4909c085d10d08c76208d2ba4db739b778e1523b Mon Sep 17 00:00:00 2001
 From: Sai Kishor Kothakota <sai.kishor@pal-robotics.com>
 Date: Thu, 12 Mar 2026 14:41:58 +0100
 Subject: [PATCH] Override default FETCHCONTENT_FULLY_DISCONNECTED flag (#1)
